@@ -1,7 +1,7 @@
 # Workflow + Metadata Entry Guidelines
 
 **Last updated:** February 2, 2021 - RH
-
+***
 This guide serves to introduce and document guidelines for the Loyola at 150: Student Life Timeline project, a digital exhibit of 150 years of student life, institutional history and world events impacting Loyola University Chicago and Mundelein from 1870-2020. 
 
 - This project involves the creation of a repository of relevant media on Omeka S, the writing of metadata for such media, and the crafting of exhibit pages and decade timelines to showcase these media. 
