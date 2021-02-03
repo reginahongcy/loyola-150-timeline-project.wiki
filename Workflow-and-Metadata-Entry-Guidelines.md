@@ -25,7 +25,7 @@ This guide serves to introduce and document guidelines for the Loyola at 150: St
 3. Create an "Item" entry for the media and enter metadata according to the guidelines.
 4. Open relevant decade folder in Sharepoint. For instance, if your image is for a 1980s event, open the folder named **"1980s"**.
 5. Select the URL link for the TimelineJS Google spreadsheet.
-6. Enter metadata according to the guidelines. Make sure to use the front-end media link in the "Media" column of the spreadsheet. It should look like what's below:
+6. Enter metadata according to the guidelines. Make sure to use the front-end media link in the "Media Credit" column of the spreadsheet. The URL should look like what's below:
 ```html
 http://libapps.luc.edu/digitalexhibits/s/150-student-life-timeline/item/2591
 ```
