@@ -12,7 +12,7 @@ This guide serves to introduce and document guidelines for the Loyola at 150: St
   - University and Marketing Communications' galleries, Loyola University Chicago
   - External repositories with images licensed for creative commons use (as noted in the metadata)
 
-- The resource template for metadata was created by Ashley Howdeshell, Assistant University Archivist at the University Archives and Special Collections, Loyola University Chicago. Specific guidelines for metadata entry can be found in the section below. 
+- The resource template for metadata was created by Ashley Howdeshell, Assistant University Archivist at the University Archives and Special Collections, Loyola University Chicago. Specific guidelines for metadata entry can be found in the [section below](omeka-s-workflow). 
 
 ***
 ## Workflow
