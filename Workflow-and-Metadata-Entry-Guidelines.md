@@ -1,6 +1,6 @@
 # Workflow + Metadata Entry Guidelines
 
-**Last updated:** February 2, 2021 - RH
+**Last updated:** February 15, 2021 - RH
 ***
 This guide serves to introduce and document guidelines for the Loyola at 150: Student Life Timeline project, a digital exhibit of 150 years of student life, institutional history and world events impacting Loyola University Chicago and Mundelein from 1870-2020. 
 
@@ -14,5 +14,5 @@ This guide serves to introduce and document guidelines for the Loyola at 150: St
 
 - The Omeka S resource template for metadata was created by Ashley Howdeshell, Assistant University Archivist at the University Archives and Special Collections, Loyola University Chicago. 
 
-The PDF of the project manual is available [here](). 
+Download the [PDF of the project manual here](https://github.com/reginahongcy/loyola-150-timeline-project/blob/main/Project%20Manual.pdf). 
 
