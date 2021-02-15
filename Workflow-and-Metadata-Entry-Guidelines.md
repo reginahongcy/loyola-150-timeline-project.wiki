@@ -12,26 +12,7 @@ This guide serves to introduce and document guidelines for the Loyola at 150: St
   - University and Marketing Communications' galleries, Loyola University Chicago
   - External repositories with images licensed for creative commons use (as noted in the metadata)
 
-- The Omeka S resource template for metadata was created by Ashley Howdeshell, Assistant University Archivist at the University Archives and Special Collections, Loyola University Chicago. Specific guidelines for metadata entry can be found in the [**"Omeka S Workflow"** section](#omeka-s-workflow). 
+- The Omeka S resource template for metadata was created by Ashley Howdeshell, Assistant University Archivist at the University Archives and Special Collections, Loyola University Chicago. 
 
-***
-## Workflow
-### Getting Started
-- File names
-- File locations
-### Overall Workflow
-1. Download media you are working on to a local computer.
-2. Log into Omeka S. 
-3. Create an "Item" entry for the media and enter metadata according to the guidelines.
-4. Open relevant decade folder in Sharepoint. For instance, if your image is for a 1980s event, open the folder named **"1980s"**.
-5. Select the URL link for the TimelineJS Google spreadsheet.
-6. Enter metadata according to the guidelines. Make sure to use the front-end media link in the "Media Credit" column of the spreadsheet. The URL should look like what's below:
-```html
-http://libapps.luc.edu/digitalexhibits/s/150-student-life-timeline/item/2591
-```
-7. Add files to the following Sharepoint folders:
-  - Resources by decade > specific decade folder
-  - Repository's folder (UASC/WLA only) 
+The PDF of the project manual is available [here](). 
 
-### Omeka S Workflow
-### TimelineJS Workflow
